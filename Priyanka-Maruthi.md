@@ -1,1 +1,1 @@
-..
+* April 15 Friday --> We have initally created the project by taking the sample project from apache beam java SDK
