@@ -1,5 +1,5 @@
 
-### Friday-April 22,2022:
+### Sunday-April 24,2022:
 
 I have updated my readme with some useful commands and tried to figure out Job2 
 
