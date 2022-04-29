@@ -1,5 +1,14 @@
+### Friday3-April 29,2022:
 
-### Sunday-April 24,2022:
+I have worked on job 2 and job 3 and trying I got an error while executing it and I am trying to figure it out.
+
+[Commit link](https://github.com/sowmya-yalamarthi/BigData-Beam-Java/commit/4d4268953ed0f75b64f5c5f8d8f068695b8d5edd)
+
+### Wednesday-April 26,2022:
+
+I have worked on fixing issues with Job2 and Job3.
+
+### Sunday-April 24, 2022:
 
 I have updated my readme with some useful commands and tried to figure out Job2 
 
