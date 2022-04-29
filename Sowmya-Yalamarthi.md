@@ -3,7 +3,9 @@
 
 I have updated my readme with some useful commands and tried to figure out Job2 
 
-[Commit link](https://github.com/sowmya-yalamarthi/BigData-Beam-Java/commit/d9822ddcd59ec3f70235da23f2b388b794615e9b)
+[Commit link 1](https://github.com/sowmya-yalamarthi/BigData-Beam-Java/commit/d9822ddcd59ec3f70235da23f2b388b794615e9b)
+
+[Commit link 2](https://github.com/sowmya-yalamarthi/BigData-Beam-Java/commit/d8e9f9deb635c6fe919bcf104e3e91d5c11bcf71)
 
 ### Wednesday-April 20, 2022: 
 I have updated the Ranked page and voting page after adding DoFn in the minimal page rank java file.
